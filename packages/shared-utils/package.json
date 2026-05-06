@@ -1,0 +1,16 @@
+{
+  "name": "@stories/shared-utils",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "echo \"No lint configured for shared-utils\""
+  },
+  "dependencies": {
+    "@stories/shared-types": "workspace:*"
+  }
+}

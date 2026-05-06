@@ -1,0 +1,20 @@
+{
+  "name": "stories-english",
+  "private": true,
+  "version": "0.1.0",
+  "description": "English learning app monorepo (web + api + shared packages)",
+  "packageManager": "pnpm@10.9.0",
+  "scripts": {
+    "dev": "concurrently -n api,web -c yellow,cyan \"pnpm --filter @stories/api dev\" \"pnpm --filter @stories/web dev\"",
+    "build": "pnpm -r --if-present build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "lint": "pnpm -r --if-present lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
